@@ -15,3 +15,4 @@
 
 ## 📆 개발 기간
 > 2024.04.11 ~ 2024.05.17 (약 5주)
+![전체일정](https://github.com/Codeit-FE3-Part4-team1-Final/Mogazoa/assets/122016324/d5e34d00-06a8-4d23-aca9-695b2db23425)
