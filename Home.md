@@ -1,5 +1,5 @@
 ## 프로젝트 소개
-https://github.com/Codeit-FE3-Part4-team1-Final/Mogazoa/assets/122016324/09b113b3-da3b-403f-9263-70c217feac03
+![메인페이지](https://github.com/Codeit-FE3-Part4-team1-Final/Mogazoa/assets/122016324/585b16c1-ebab-422f-9b0c-41228487bb04)
 음악, 식당, 영화, 강의, 여행지, 전자기기, 호텔, 와인, 옷, 앱 등 다양한 분야의 상품을 리뷰하는 플랫폼
 
 * mogazoa 프로젝트 : [안내 문서](https://codeit.notion.site/Mogazoa-631abba6780048859d73d74eabf0070f) 
