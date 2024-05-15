@@ -1,5 +1,8 @@
 ## ⚙️ R&R 분배
 
+![User Flow](https://github.com/Codeit-FE3-Part4-team1-Final/Mogazoa/assets/122016324/ecedc7e2-072c-46f5-b6fe-672f1854774a)
+
+
 ### 📄 송상훈 (메인페이지, 로그인/회원가입 페이지)
 
 ### 📄 이시열 (프로필 페이지)
